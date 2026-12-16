@@ -76,7 +76,7 @@ export const QuestRoulette: React.FC<QuestRouletteProps> = ({
             Side Quest Roulette
           </h1>
           <p className="text-sm sm:text-base text-[#6E6A63] max-w-xl">
-            Every activity is all-ages, zero-car, and free to start right now. Pick your setting and roll a quest.
+            Every activity is all-ages, free, and easy to start right now. Pick your setting and roll a quest.
           </p>
         </div>
 

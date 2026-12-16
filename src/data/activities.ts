@@ -101,7 +101,7 @@ export const FIELD_STAMPS: BadgeDefinition[] = [
   },
 ];
 
-// 90 unique, all-ages, zero-car, free activities (6 per Where × Vibe combination)
+// 90 unique, all-ages, free activities (6 per Where × Vibe combination)
 export const BUILT_IN_ACTIVITIES: Activity[] = [
   // ============================================================================
   // AT HOME — CREATIVE (6)

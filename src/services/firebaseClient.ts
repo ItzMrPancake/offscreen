@@ -49,12 +49,12 @@ import { deriveInitialProgression } from '../utils/offscreenLogic';
  * ============================================================================
  */
 export const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-  messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-  appId: 'YOUR_APP_ID',
+  apiKey: 'AIzaSyCfbqTU9dnd_1-WsTedSh07f41x-_5MfmQ',
+  authDomain: 'offscreen-48e51.firebaseapp.com',
+  projectId: 'offscreen-48e51',
+  storageBucket: 'offscreen-48e51.firebasestorage.app',
+  messagingSenderId: '150838713037',
+  appId: '1:150838713037:web:3e76eff8887fae0bdde784',
 };
 
 export function isFirebaseConfigured(): boolean {

@@ -74,7 +74,7 @@ export const BucketListView: React.FC<BucketListViewProps> = ({
           IRL Bucket List
         </h1>
         <p className="text-sm sm:text-base text-[#6E6A63] max-w-xl">
-          Collect skills to learn, books to read, and zero-car neighborhood adventures. Checking one off logs it straight into your Scrapbook.
+          Collect skills to learn, books to read, and nearby neighborhood adventures. Checking one off logs it straight into your Scrapbook.
         </p>
       </div>
 

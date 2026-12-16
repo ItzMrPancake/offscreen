@@ -84,7 +84,7 @@ export const AddIdeaModal: React.FC<AddIdeaModalProps> = ({ isOpen, onClose, onA
               Add Your Own Side Quest
             </h2>
             <p className="text-xs text-[#6E6A63]">
-              Keep it screen-free, zero-car, and easy to start anytime.
+              Keep it screen-free, budget-friendly, and easy to start anytime.
             </p>
           </div>
           <button

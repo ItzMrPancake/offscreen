@@ -96,7 +96,7 @@ export const AuthLanding: React.FC<AuthLandingProps> = ({
             Put the phone down. Step into the day you actually remember.
           </h1>
           <p className="text-base sm:text-lg text-[#6E6A63] leading-relaxed max-w-xl">
-            Discover all-ages, zero-car, free real-world activities you can start in five minutes—then set a calm Present Mode timer and collect your offline memories in a personal scrapbook.
+            Discover all-ages, free real-world activities you can start in five minutes—then set a calm Present Mode timer and collect your offline memories in a personal scrapbook.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 max-w-xl">
@@ -106,7 +106,7 @@ export const AuthLanding: React.FC<AuthLandingProps> = ({
                 Side Quest Roulette
               </h2>
               <p className="text-sm text-[#6E6A63] mt-1">
-                36+ screen-free ideas filtered by where you are and your mood.
+                90+ screen-free ideas filtered by where you are and your mood.
               </p>
             </div>
             <div className="bg-white border border-[#E8E4DC] rounded-2xl p-4 shadow-[0_2px_10px_rgba(28,27,24,0.03)]">
@@ -271,7 +271,7 @@ export const AuthLanding: React.FC<AuthLandingProps> = ({
       </main>
 
       <footer className="max-w-5xl w-full mx-auto text-xs text-[#6E6A63] flex flex-wrap items-center justify-between gap-2 pt-4 border-t border-[#E8E4DC]">
-        <span>All built-in quests are all-ages, zero-car, and free.</span>
+        <span>All built-in quests are all-ages, screen-free, and free.</span>
         <span>Demo Mode saves privately in your browser.</span>
       </footer>
     </div>
